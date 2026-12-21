@@ -1,16 +1,16 @@
 {
     "source": "LiveMint",
-    "updated_at": "2026-12-20T21:18:35.033318+00:00",
+    "updated_at": "2026-12-21T04:51:11.375807+00:00",
     "indices": {
         "sensex": {
-            "price": 83654.4,
-            "change": 67.85,
-            "change_percent": 0.08
+            "price": 83176.88,
+            "change": -477.52,
+            "change_percent": -0.57
         },
         "nifty50": {
-            "price": 25728.55,
-            "change": 68.3,
-            "change_percent": 0.27
+            "price": 25610.45,
+            "change": -118.1,
+            "change_percent": -0.46
         }
     }
 }
