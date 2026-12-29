@@ -1,21 +1,21 @@
 {
     "source": "LiveMint",
     "source_url": "https://livemint.com",
-    "updated_at": "2026-12-29T06:35:47.452744+00:00",
+    "updated_at": "2026-12-29T17:01:11.435680+00:00",
     "indices": {
         "NAS100": {
             "name": "NASDAQ 100",
-            "price": 27961.55,
-            "change": 71.1,
-            "change_percent": 0.25,
-            "market_time": "Mon, 28 Dec 2026 21:50:00 GMT"
+            "price": 27890.8,
+            "change": 0.35,
+            "change_percent": 0.0,
+            "market_time": "Tue, 29 Dec 2026 17:00:00 GMT"
         },
         "SPX500": {
             "name": "S&P 500",
-            "price": 7428.85,
-            "change": 44.4,
-            "change_percent": 0.6,
-            "market_time": "Mon, 28 Dec 2026 21:50:00 GMT"
+            "price": 7404.55,
+            "change": 20.1,
+            "change_percent": 0.27,
+            "market_time": "Tue, 29 Dec 2026 17:00:00 GMT"
         }
     }
 }
